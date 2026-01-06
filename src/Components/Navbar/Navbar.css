@@ -1,0 +1,40 @@
+.box-container{
+    width: 350px;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 10px;
+    background-color: #f2f7fc;
+    border: 0.5px solid grey;
+    padding: 5px;
+}
+
+
+.box{
+    height: 70px;
+    width:60px;
+    background-color: #e1e8ef; 
+    border-radius: 10px;
+
+    /* Center content inside each box */
+  display: flex;
+  flex-direction: column;   /* stack icon + text vertically */
+  align-items: center;      /* center horizontally */
+  justify-content: space-evenly;  /* center vertically */
+
+    font-size: 14px;          /* set consistent font size */
+    font-family: Arial, sans-serif; /* or any font you prefer */
+    color: #4f5154;             /* text color */
+
+}
+
+.box:hover {
+  background-color: #f0f0f0; /* subtle hover effect */
+  cursor: pointer;
+  color: black;
+}
+
+.box.active {
+  background: linear-gradient(135deg, #fd8f18, #f1430d);
+  color: #fff; /* make text/icons white for contrast */
+  font-weight: 600;
+}

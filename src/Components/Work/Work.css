@@ -1,0 +1,69 @@
+.work-container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  background-color: #fff;
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  overflow: auto;
+  height: 500px;
+  padding: 20px;
+}
+
+.work-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #333;
+}
+
+.work-card {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-left: 4px solid#fa8c16;
+  background: #f9f9f9;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.role {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.duration {
+  font-style: italic;
+  color: #666;
+}
+
+.company {
+  font-weight: 500;
+  color: #444;
+}
+
+.project {
+  margin: 8px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+.contributions {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.contributions li {
+  margin-bottom: 6px;
+  line-height: 1.4;
+  color: #555;
+}
